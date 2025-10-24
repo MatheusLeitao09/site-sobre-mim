@@ -1,0 +1,90 @@
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+
+header, main, footer {
+    padding: 20px;
+}
+
+header {
+    padding-top: 40px;
+}
+#habilidades ul {
+    list-style-type: none; /* Remove os pontos */
+    padding: 0;
+    margin: 0 auto;
+    width: fit-content; 
+    text-align: left; 
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+section {
+    margin-bottom: 30px;
+    padding: 10px;
+}
+
+
+#alternar-tema {
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+
+body.claro {
+    background-color: #f0f0f0; 
+    color: #333; 
+}
+
+body.claro main {
+    background-color: #fff; 
+}
+
+body.claro #alternar-tema {
+    background-color: #007bff; 
+    color: white;
+}
+
+
+body.escuro {
+    background-color: #121212; 
+    color: #f0f0f0; 
+}
+
+body.escuro main {
+    background-color: #1e1e1e;
+}
+
+body.escuro #alternar-tema {
+    background-color: #6a0dad; 
+    color: #fff;
+}
+
+body.escuro a {
+    color: #8c9eff; }
+
+#sobre img {
+    display: block; 
+    width: 150px; 
+    object-fit: cover; 
+    border-radius: 10%; 
+    margin: 0 auto 1.5rem auto; 
+    box-shadow: 0 0 10px rgba(0,0,0,0.15); 
+}
